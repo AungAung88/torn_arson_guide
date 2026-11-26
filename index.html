@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arson Crimes 2.0 Guide — Torn City</title>
+  <meta name="description" content="Comprehensive Crime 2.0 arson guide for Torn City. Covers all 83+ buildings, crime variants, damage outcomes, item requirements, and scenario tips." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ember-container" id="emberContainer" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-badge">
+        <span class="flame-icon">🔥</span>
+        <span class="badge-text">TORN CITY — CRIME 2.0</span>
+      </div>
+      <h1 class="site-title">Arson Crimes<br><span class="subtitle-accent">2.0 Guide</span></h1>
+      <p class="site-tagline">Scenario-based arson for every building — crime variants, damage outcomes &amp; item requirements</p>
+      <div class="header-stats">
+        <div class="stat-pill">
+          <span class="stat-num" id="statBuildings">83</span>
+          <span class="stat-label">Buildings</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Crime Types</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Damage Modes</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="sticky-nav" id="stickyNav" role="navigation" aria-label="Guide sections">
+    <div class="nav-inner">
+      <a href="#overview"    class="nav-link active" data-section="overview">Overview</a>
+      <a href="#how-it-works" class="nav-link" data-section="how-it-works">How It Works</a>
+      <a href="#buildings"   class="nav-link" data-section="buildings">Buildings</a>
+      <a href="#crime-types" class="nav-link" data-section="crime-types">Crime Types</a>
+      <a href="#items"       class="nav-link" data-section="items">Items</a>
+      <a href="#tips"        class="nav-link" data-section="tips">Tips</a>
+    </div>
+  </nav>
+
+  <main class="main-content">
+
+    <!-- ── OVERVIEW ─────────────────────────────────────── -->
+    <section id="overview" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">01</span> Overview</h2>
+        <p class="section-desc">What changed in Crime 2.0 and why arson is different now</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="info-card">
+          <div class="card-icon">🎭</div>
+          <h3>Scenario-Based</h3>
+          <p>Crimes are no longer a single click. Each arson presents a <strong>scenario</strong> where you make choices that directly determine the outcome — damage level, cause of fire, and whether an insurance claim is triggered.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">🏢</div>
+          <h3>Building Targets</h3>
+          <p>There are <strong>83+ unique building types</strong> to target, from Shacks to Palaces. Each building has its own set of available crime variants and damage thresholds.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">🔥</div>
+          <h3>Damage Outcomes</h3>
+          <p>Crimes now specify a <strong>damage goal</strong> — total destruction, over/under a percentage, or within a specific range. Items you bring determine how much damage is dealt.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">⚡</div>
+          <h3>Nerve Still Applies</h3>
+          <p>Nerve is still spent per crime attempt. Cost varies by building tier and crime variant complexity. Failed scenarios still consume nerve.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">🧪</div>
+          <h3>Items Matter</h3>
+          <p>Specific <strong>items are required</strong> for certain crime types (e.g. accidental cause variants). Other items are optional but influence how much damage you can deal to a target.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">📋</div>
+          <h3>Crime Variants</h3>
+          <p>Each building offers multiple crime types: <strong>Simple Arson</strong>, <strong>Accidental Cause</strong>, and <strong>Accidental + Insurance Claim</strong>, each with its own objectives and requirements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ───────────────────────────────── -->
+    <section id="how-it-works" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">02</span> How It Works</h2>
+        <p class="section-desc">The Crime 2.0 scenario flow, step by step</p>
+      </div>
+
+      <div class="walkthrough-box">
+        <h3 class="walkthrough-title">🔥 The Crime 2.0 Arson Flow</h3>
+        <ol class="steps-list">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div class="step-content">
+              <strong>Select a Building</strong>
+              <p>Navigate to <code>Crimes → Arson</code> and choose a building target. Buildings vary in difficulty and reward.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div class="step-content">
+              <strong>Choose a Crime Variant</strong>
+              <p>Pick your objective — <em>Simple Arson</em>, <em>Accidental Cause</em>, or <em>Accidental + Insurance Claim</em>. Each has different requirements and payouts.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div class="step-content">
+              <strong>Set Your Damage Target</strong>
+              <p>Some variants require a specific damage outcome (e.g. total destruction, over 80% damage, between 40–60%). Choose items accordingly.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">4</span>
+            <div class="step-content">
+              <strong>Bring the Right Items</strong>
+              <p>Equip items before committing. Required items are mandatory for certain variants. Optional items adjust your damage output up or down.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">5</span>
+            <div class="step-content">
+              <strong>Play Through the Scenario</strong>
+              <p>The crime presents choices. Your decisions — combined with your items — determine the final damage dealt and whether the crime succeeds.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num">6</span>
+            <div class="step-content">
+              <strong>Collect Reward or Face Consequences</strong>
+              <p>Success pays cash + XP. Failure risks jail, with time proportional to the crime's severity and your damage target.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Crime Type Quick Reference -->
+      <div class="type-reference-grid">
+        <div class="type-ref-card type-simple">
+          <div class="type-ref-icon">🔥</div>
+          <div class="type-ref-name">Simple Arson</div>
+          <div class="type-ref-desc">Set a building on fire. Straightforward — no special items needed for accidental cause. Damage outcome is the main variable.</div>
+        </div>
+        <div class="type-ref-card type-accidental">
+          <div class="type-ref-icon">🎭</div>
+          <div class="type-ref-name">Accidental Cause</div>
+          <div class="type-ref-desc">Make the fire look like an accident. Requires specific items to fake the cause. Higher reward for successful cover story.</div>
+        </div>
+        <div class="type-ref-card type-insurance">
+          <div class="type-ref-icon">📄</div>
+          <div class="type-ref-name">Accidental + Insurance</div>
+          <div class="type-ref-desc">Stage an accident <em>and</em> trigger an insurance claim. Most complex variant — specific items required, highest payout.</div>
+        </div>
+      </div>
+
+      <!-- Damage Mode Reference -->
+      <h3 class="subsection-title">Damage Outcome Modes</h3>
+      <div class="damage-grid">
+        <div class="damage-card">
+          <div class="damage-icon">💥</div>
+          <div class="damage-label">Total Destruction</div>
+          <div class="damage-desc">100% damage — building completely razed. Requires maximum-output items.</div>
+        </div>
+        <div class="damage-card">
+          <div class="damage-icon">📈</div>
+          <div class="damage-label">More Than X%</div>
+          <div class="damage-desc">Damage must exceed a threshold (e.g. &gt;80%). Need items that push output high enough.</div>
+        </div>
+        <div class="damage-card">
+          <div class="damage-icon">📉</div>
+          <div class="damage-label">Less Than X%</div>
+          <div class="damage-desc">Damage must stay under a ceiling (e.g. &lt;40%). Use weaker items or fewer of them.</div>
+        </div>
+        <div class="damage-card">
+          <div class="damage-icon">↔️</div>
+          <div class="damage-label">Between X%–Y%</div>
+          <div class="damage-desc">Damage must land in a specific window (e.g. 40–60%). Most precise — requires careful item selection.</div>
+        </div>
+        <div class="damage-card">
+          <div class="damage-icon">🎯</div>
+          <div class="damage-label">Any / No Target</div>
+          <div class="damage-desc">Some variants have no specific damage requirement. Focus is on the scenario outcome instead.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BUILDINGS ──────────────────────────────────── -->
+    <section id="buildings" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">03</span> Buildings</h2>
+        <p class="section-desc">All arson targets — search, filter, and explore crime variants</p>
+      </div>
+
+      <!-- Search + Filter Bar -->
+      <div class="search-filter-bar">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="buildingSearch"
+            class="search-input"
+            placeholder="Search buildings…"
+            aria-label="Search buildings"
+            autocomplete="off"
+          />
+          <button class="search-clear" id="searchClear" aria-label="Clear search" hidden>✕</button>
+        </div>
+        <div class="filter-row">
+          <select id="filterCategory" class="control-select" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <option value="residential">Residential</option>
+            <option value="commercial">Commercial</option>
+            <option value="industrial">Industrial</option>
+            <option value="institutional">Institutional</option>
+            <option value="entertainment">Entertainment</option>
+          </select>
+          <select id="filterStatus" class="control-select" aria-label="Filter by data status">
+            <option value="all">All Buildings</option>
+            <option value="has-data">Has Crime Data</option>
+            <option value="no-data">Needs Data</option>
+          </select>
+          <span class="result-count" id="resultCount">83 buildings</span>
+        </div>
+      </div>
+
+      <!-- Building Grid -->
+      <div class="building-grid" id="buildingGrid" role="list">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Empty state -->
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">🔍</div>
+        <p>No buildings match your search.</p>
+      </div>
+    </section>
+
+    <!-- ── CRIME TYPES ────────────────────────────────── -->
+    <section id="crime-types" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">04</span> Crime Types</h2>
+        <p class="section-desc">In-depth breakdown of each Crime 2.0 arson variant</p>
+      </div>
+
+      <div class="crime-type-cards">
+
+        <div class="ct-card ct-simple">
+          <div class="ct-header">
+            <span class="ct-icon">🔥</span>
+            <div>
+              <h3 class="ct-name">Simple Arson</h3>
+              <span class="ct-badge badge-simple">Type 1</span>
+            </div>
+          </div>
+          <div class="ct-body">
+            <p>The most accessible Crime 2.0 arson variant. Set a building on fire without needing to fake a cause or manufacture an accident. The scenario focuses on <strong>damage control</strong> — hitting your target damage range with the items you bring.</p>
+            <ul class="ct-list">
+              <li><span class="ct-check">✓</span> No special items required (beyond damage items)</li>
+              <li><span class="ct-check">✓</span> Available on most buildings</li>
+              <li><span class="ct-check">✓</span> Lower complexity — good for learning the system</li>
+              <li><span class="ct-x">✗</span> Lower payout than accidental variants</li>
+            </ul>
+            <div class="ct-note">
+              <strong>Damage targets</strong> still apply — you must hit your required damage % to succeed.
+            </div>
+          </div>
+        </div>
+
+        <div class="ct-card ct-accidental">
+          <div class="ct-header">
+            <span class="ct-icon">🎭</span>
+            <div>
+              <h3 class="ct-name">Accidental Cause</h3>
+              <span class="ct-badge badge-accidental">Type 2</span>
+            </div>
+          </div>
+          <div class="ct-body">
+            <p>Stage the fire so it appears accidental — a gas leak, electrical fault, candle left burning, etc. Requires <strong>specific items</strong> to plant a believable cause. The scenario will test whether your cover story holds.</p>
+            <ul class="ct-list">
+              <li><span class="ct-check">✓</span> Higher reward than simple arson</li>
+              <li><span class="ct-check">✓</span> Accidental framing reduces your legal exposure in-scenario</li>
+              <li><span class="ct-x">✗</span> Specific items required — crime fails without them</li>
+              <li><span class="ct-x">✗</span> More scenario steps / decisions</li>
+            </ul>
+            <div class="ct-note">
+              <strong>Item requirement is strict</strong> — check each building's crime data before attempting.
+            </div>
+          </div>
+        </div>
+
+        <div class="ct-card ct-insurance">
+          <div class="ct-header">
+            <span class="ct-icon">📄</span>
+            <div>
+              <h3 class="ct-name">Accidental + Insurance Claim</h3>
+              <span class="ct-badge badge-insurance">Type 3</span>
+            </div>
+          </div>
+          <div class="ct-body">
+            <p>The most complex variant — stage an accidental fire <em>and</em> manipulate the resulting insurance claim. Requires both <strong>cause items</strong> and additional <strong>claim-related items</strong>. Highest risk, highest reward.</p>
+            <ul class="ct-list">
+              <li><span class="ct-check">✓</span> Highest cash payout of all arson types</li>
+              <li><span class="ct-check">✓</span> Insurance claim adds a bonus payout layer</li>
+              <li><span class="ct-x">✗</span> Multiple item requirements</li>
+              <li><span class="ct-x">✗</span> More scenario failure points</li>
+              <li><span class="ct-x">✗</span> Longer jail time on failure</li>
+            </ul>
+            <div class="ct-note">
+              <strong>Plan carefully</strong> — missing any required item causes the insurance angle to collapse.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── ITEMS ─────────────────────────────────────── -->
+    <section id="items" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">05</span> Items</h2>
+        <p class="section-desc">How items affect damage and which are required for specific variants</p>
+      </div>
+
+      <div class="items-explainer">
+        <div class="items-rule-card">
+          <h3>🔥 Damage Items</h3>
+          <p>Items carried to an arson determine how much damage is dealt. Different items produce different output levels — bringing more powerful items pushes damage higher, while lighter items keep damage controlled.</p>
+          <p>This is how you hit specific damage ranges like <em>"between 40–60%"</em> — choose items whose combined output lands in that window.</p>
+        </div>
+        <div class="items-rule-card">
+          <h3>🎭 Cause Items</h3>
+          <p>Required specifically for <strong>Accidental Cause</strong> and <strong>Accidental + Insurance</strong> variants. These items plant a believable cause of ignition (e.g. faulty wiring supplies, gas canisters, etc.).</p>
+          <p>Without the required cause item, the accidental cover story fails and the crime cannot succeed.</p>
+        </div>
+        <div class="items-rule-card">
+          <h3>📄 Insurance Items</h3>
+          <p>Required for the <strong>Accidental + Insurance Claim</strong> variant. These items are used to manipulate the claim — forged documents, falsified records, or similar.</p>
+          <p>Specific item requirements vary per building — refer to individual building crime data.</p>
+        </div>
+      </div>
+
+      <div class="items-note-box">
+        <span class="items-note-icon">📝</span>
+        <div>
+          <strong>Item data is building-specific.</strong> Exact item names, quantities, and their damage output values per building are tracked in each building's crime entries below. As more data is collected, item entries will be filled in for each building.
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TIPS ──────────────────────────────────────── -->
+    <section id="tips" class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="accent">06</span> Tips &amp; Tricks</h2>
+        <p class="section-desc">Getting the most out of Crime 2.0 arson</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card tip-gold">
+          <div class="tip-tag">💡 Key Mechanic</div>
+          <h3>Items control your damage — plan before committing</h3>
+          <p>Unlike the old system, success isn't random. Bring the right items and you <em>will</em> hit your damage target. Bring the wrong ones and you'll miss the window. Always check the target range before loading out.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-tag">🎯 Damage Precision</div>
+          <h3>Between % targets are the trickiest</h3>
+          <p>Crimes requiring damage between X%–Y% demand precise item selection. Too strong and you overshoot; too weak and you fall short. If you're new, practice on simpler buildings first.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-tag">📦 Be Prepared</div>
+          <h3>Always carry cause items if doing accidental variants</h3>
+          <p>Accidental cause crimes hard-fail if you don't have the required item. Double-check requirements in the building entry before attempting — wasting nerve on a guaranteed fail is costly.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-tag">💰 Reward Ladder</div>
+          <h3>Simple → Accidental → Insurance</h3>
+          <p>Rewards scale with complexity. Insurance claim variants pay the most. Start with simple arson to learn a building's mechanics, then upgrade to accidental/insurance once you're comfortable.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-tag">⚖️ Jail Risk</div>
+          <h3>Higher variants = longer jail on failure</h3>
+          <p>Insurance claim failures carry longer jail times. Have bail money or a faction bust-out plan ready when targeting complex variants, especially on higher-tier buildings.</p>
+        </div>
+        <div class="tip-card tip-warn">
+          <div class="tip-tag">⚠️ Avoid</div>
+          <h3>Don't attempt accidental variants without items</h3>
+          <p>It won't just fail — it will fail <em>immediately</em> and you'll still lose your nerve. Always confirm item requirements in the building data before committing.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BUILDING DETAIL MODAL -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" id="modalPanel">
+      <button class="modal-close" id="modalClose" aria-label="Close building details">✕</button>
+      <div class="modal-header" id="modalHeader">
+        <div class="modal-category-badge" id="modalCategory"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-subtitle" id="modalSubtitle"></p>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">🔥 Torn Arson 2.0 Guide</div>
+      <p class="footer-note">Fan-made guide — not affiliated with Torn City or Chedburn Networks. Crime 2.0 data is community-sourced and updated as new information becomes available.</p>
+      <p class="footer-version">Last updated: November 2026 · <span id="footerBuildingCount">83</span> buildings indexed</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
